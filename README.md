@@ -59,6 +59,7 @@ A complete data analysis project where I worked with a Superstore sales dataset 
 
 This project helped me understand how Python, SQL, and Power BI can work together in a real-world data analysis workflow.
 
+[View Project →](https://github.com/janhavinmehta25/superstore-sales-analysis)
 ---
 
 ## 🌱 Currently Working On
